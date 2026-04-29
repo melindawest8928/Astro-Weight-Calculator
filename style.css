@@ -1,0 +1,59 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  text-align: center;
+  background-image: url("https://wallpaperaccess.com/full/28494.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+
+}
+
+h1 {
+  margin-bottom: 80px;
+  font-size: 80px;
+}
+
+.container {   
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 20px;
+  width: fit-content;
+  margin: 100px auto;
+  text-align: center;
+  border-radius: 10px;
+}
+
+input, select, button {   
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  ;
+}
+#output {   
+  color: white;
+  font-size: 20px;
+}
+
+#calculate-button {
+    font-size: 35px;
+    background-color: black;
+    color: white;
+    
+}
+
+#calculate-button:hover {
+    background-color: red;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two equal columns */
+  column-gap: 150px; 
+  row-gap: 10px;
+  font-size: 30px;
+}
+
+
